@@ -1,6 +1,17 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Deckbots</title>
-<script>location.replace('/Deckbots/');</script>
+<noscript><meta http-equiv="refresh" content="0; url=/Deckbots/"></noscript>
+<link rel="canonical" href="https://thaend8.github.io/Deckbots/">
 <style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b0f14;color:#e8edf2;font:16px system-ui,sans-serif}a{color:#3fd9d2}</style>
-</head><body><p>Abriendo Deckbots... <a href="/Deckbots/">Toca aqui si no abre</a></p></body></html>
+</head><body><p>Abriendo Deckbots... <a href="/Deckbots/">Toca aqui si no abre</a></p>
+<script>
+(function () {
+  var done = false, go = function () { if (done) return; done = true; location.replace('/Deckbots/' + location.search + location.hash); };
+  try {
+    var q = 'p=' + encodeURIComponent('/enlace') + '&t=' + encodeURIComponent('Clic al enlace') + (document.referrer ? '&r=' + encodeURIComponent(document.referrer) : '') + '&s=' + encodeURIComponent(screen.width + ',' + screen.height + ',' + (window.devicePixelRatio || 1)) + '&rnd=' + Math.random().toString(36).slice(2);
+    var img = new Image(); img.onload = img.onerror = go; img.src = 'https://deckbots.goatcounter.com/count?' + q;
+  } catch (e) {}
+  setTimeout(go, 600);
+})();
+</script></body></html>
