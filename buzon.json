@@ -1,0 +1,18 @@
+{
+ "latest": "10.14",
+ "url": "https://thaend8.github.io/#descargar",
+ "msgs": [
+  {
+   "id": "v10-14",
+   "fecha": "2026-12-02",
+   "titulo": "Novedades de la V10.14",
+   "texto": "Los duelos duran hasta 25 turnos y del turno 20 en adelante siempre hay un evento de ataque. Pétreo y Cuarzo tienen más vida. El empate da más XP y Pulso, y ya no corta tu racha en el Hexx. En la ruleta, el Rojo seguro sale cada 15 giros."
+  },
+  {
+   "id": "buzon",
+   "fecha": "2026-12-02",
+   "titulo": "Nuevo: el buzón de P.I.D.",
+   "texto": "Aquí te avisaré cuando salga una versión nueva y de las novedades de Deckbots. Para jugar con un amigo en línea, los dos necesitan la misma versión."
+  }
+ ]
+}
