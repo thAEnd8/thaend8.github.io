@@ -1,7 +1,13 @@
 {
- "latest": "10.14",
+ "latest": "11.0",
  "url": "https://thaend8.github.io/#descargar",
  "msgs": [
+  {
+   "id": "v11-0",
+   "fecha": "2026-12-02",
+   "titulo": "Ya llegó la V11.0",
+   "texto": "Ahora puedes poner cristal de elemento en hasta 3 cartas. A partir de esta versión, los cambios al combate saldrán juntos en versiones grandes (V12, V13…), así casi siempre podrás jugar en línea con tus amigos aunque no actualicen el mismo día."
+  },
   {
    "id": "v10-14",
    "fecha": "2026-12-02",
