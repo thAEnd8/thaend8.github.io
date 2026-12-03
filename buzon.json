@@ -1,7 +1,13 @@
 {
- "latest": "11.0",
+ "latest": "11.1",
  "url": "https://thaend8.github.io/#descargar",
  "msgs": [
+  {
+   "id": "v11-1",
+   "fecha": "2026-12-02",
+   "titulo": "V11.1: historial al final",
+   "texto": "Al terminar un duelo ya puedes tocar Ver historial para repasar qué jugó cada quien en cada turno. Esta versión no cambia el combate: puedes seguir jugando en línea con amigos que tengan la V11.0."
+  },
   {
    "id": "v11-0",
    "fecha": "2026-12-02",
