@@ -1,7 +1,24 @@
 {
- "latest": "11.1",
+ "latest": "11.2",
  "url": "https://thaend8.github.io/#descargar",
  "msgs": [
+  {
+   "id": "p11-2",
+   "version": "11.2",
+   "fecha": "2026-12-04",
+   "titulo": "Importante: descarga el parche 11.2",
+   "texto": "Este parche trae Respaldar progreso: en Configuración creas un código con todo tu avance (nivel, cartas, cosméticos, monedas y el Hexx) y lo pegas en otro teléfono para recuperarlo. Descárgalo desde la página de Deckbots: se instala encima y no pierdes nada. No cambia el combate.",
+   "notas": [
+    "Nuevo: Respaldar progreso. En Configuración creas un código con todo tu avance; guárdalo en tus notas.",
+    "Si cambias de teléfono o reinstalas, usa Recuperar progreso y pega el código.",
+    "Girar ×5 vuelve a mostrar los 5 premios, y lo que ganas en la ruleta se suma cuando se detiene.",
+    "Los avisos del buzón salen cortos: tócalos para ver más.",
+    "No cambia el combate: puedes jugar en línea con amigos que tengan la V11.0 o la V11.1."
+   ],
+   "importante": true,
+   "link": "https://thaend8.github.io/#descargar",
+   "hasta": "11.1"
+  },
   {
    "id": "v11-1",
    "fecha": "2026-12-02",
