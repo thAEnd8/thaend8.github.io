@@ -1,7 +1,37 @@
 {
- "latest": "11.2",
+ "latest": "13.0",
  "url": "https://thaend8.github.io/#descargar",
  "msgs": [
+  {
+   "id": "v13-0-imp",
+   "version": "13.0",
+   "fecha": "2026-12-08",
+   "importante": true,
+   "hasta": "11.2",
+   "titulo": "Importante: así pasas a la V13 sin perder nada",
+   "texto": "La V13 trae cuentas en línea, ranking y Vincular con Google. Como cambió la firma de la app, esta vez no se instala encima: hay que desinstalar la anterior. Sigue estos pasos y conservas todo tu avance.",
+   "notas": [
+    "1. En este juego ve a Configuración → Respaldar progreso, copia el código y guárdalo en tus notas.",
+    "2. Desinstala Deckbots.",
+    "3. Descarga e instala la V13 desde la página de Deckbots.",
+    "4. En la V13 ve a Configuración → Recuperar progreso → ¿Tienes un código de la versión anterior? y pega tu código."
+   ],
+   "link": "https://thaend8.github.io/#descargar"
+  },
+  {
+   "id": "v13-0",
+   "version": "13.0",
+   "fecha": "2026-12-08",
+   "titulo": "Ya llegó la V13",
+   "texto": "Ahora tienes cuenta en línea, ranking del Hexx y puedes vincular tu progreso con Google para no perderlo.",
+   "notas": [
+    "Ranking: compite por Pulso con todos los jugadores.",
+    "Vincula con Google en Configuración → Tu cuenta y tu avance queda guardado.",
+    "Duelos más largos: los robots tienen más vida y cada mazo necesita al menos una Defensa y un Desvío.",
+    "Nuevo Acelerador en Herramientas para abrir Remanentes más rápido.",
+    "Puedes borrar tu cuenta cuando quieras desde Configuración."
+   ]
+  },
   {
    "id": "p11-2",
    "version": "11.2",
